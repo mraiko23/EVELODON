@@ -1,0 +1,36 @@
+# Node modules
+node_modules/
+
+# Модели
+models/
+*.model
+*.weights
+
+# Логи
+logs/
+*.log
+npm-debug.log*
+
+# Временные файлы
+tmp/
+temp/
+.cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env files
+.env
+.env.local
+
+# Build
+dist/
+build/

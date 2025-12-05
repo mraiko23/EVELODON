@@ -1,0 +1,20 @@
+{
+  "name": "evelodon-ai",
+  "version": "1.0.0",
+  "description": "EVELODON - собственная языковая модель (LLM) на JavaScript с нуля",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "train": "node examples/train.js",
+    "chat": "node chat.js",
+    "train-auto": "node train-auto.js",
+    "test": "node tests/test.js"
+  },
+  "keywords": ["ai", "llm", "neural-network", "transformer", "nlp", "evelodon"],
+  "author": "EVELODON Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
